@@ -6,7 +6,7 @@
 
 After hosting online, your portfolio will be available at:
 
-- **GitHub Pages**: `https://mo1issa.github.io/portfolio`
+- **GitHub Pages**: `https://mo1issa.github.io/Portfolio`
 - **Netlify**: `https://mohammad-issa-portfolio.netlify.app`
 - **Vercel**: `https://mohammad-issa-portfolio.vercel.app`
 
@@ -37,7 +37,7 @@ After hosting online, your portfolio will be available at:
    - Source: "Deploy from a branch"
    - Branch: "main" / "root"
    - Save
-   - Your site will be live at: `https://mo1issa.github.io/portfolio`
+   - Your site will be live at: `https://mo1issa.github.io/Portfolio`
 
 ### **Option B: Netlify (FREE)**
 
@@ -68,10 +68,10 @@ After hosting online, your portfolio will be available at:
 
 ```
 Mohammad Issa
-Full Stack Developer & UI/UX Designer
+Technical Lead | Full-Stack Developer | AI Automation Engineer
 📧 moissa2121@gmail.com | 📱 +972586996658
-🌐 Portfolio: https://mo1issa.github.io/portfolio
-💼 LinkedIn: linkedin.com/in/Moissa19999
+🌐 Portfolio: https://mo1issa.github.io/Portfolio
+💼 LinkedIn: https://www.linkedin.com/in/moissa19999/
 🐙 GitHub: github.com/Mo1issa
 📍 Jerusalem - Kufar Akab, Palestine
 ```
@@ -81,7 +81,7 @@ Full Stack Developer & UI/UX Designer
 ```
 Summary
 UI/UX designer and Full Stack Developer with a Computer Science background.
-View my complete portfolio at: https://mo1issa.github.io/portfolio
+View my complete portfolio at: https://mo1issa.github.io/Portfolio
 Experienced in React, TypeScript, Laravel, and design thinking...
 ```
 
@@ -91,11 +91,11 @@ Experienced in React, TypeScript, Laravel, and design thinking...
 Projects
 - PAL Training System (Graduation Project)
   Internship management platform with dashboards and real-time tracking
-  🌐 Live Demo: https://mo1issa.github.io/portfolio#projects
+  🌐 Live Demo: https://mo1issa.github.io/Portfolio#projects
 
 - Healthy Home - Web App
   Food discovery and calorie tracking with API integration
-  🌐 View Project: https://mo1issa.github.io/portfolio#projects
+  🌐 View Project: https://mo1issa.github.io/Portfolio#projects
 ```
 
 ---
@@ -108,14 +108,14 @@ Projects
 
    ```
    Mohammad Issa
-   Full Stack Developer & UI/UX Designer
-   Portfolio: https://mo1issa.github.io/portfolio
+   Technical Lead | Full-Stack Developer | AI Automation Engineer
+   Portfolio: https://mo1issa.github.io/Portfolio
    ```
 
 2. **Cover Letters:**
 
    ```
-   "I invite you to view my complete portfolio at https://mo1issa.github.io/portfolio
+   "I invite you to view my complete portfolio at https://mo1issa.github.io/Portfolio
    which showcases my projects in React, Laravel, and UI/UX design."
    ```
 
